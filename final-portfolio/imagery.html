@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Imagery | Riley Smith</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/slideshow.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a class="logo" href="index.html">Riley Smith</a>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="projects.html">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">MART 145 | Portfolio</p>
+            <h1>Digital Imagery</h1>
+            <p>
+                Examples of image preparation, visual presentation,
+                and interactive web design.
+            </p>
+        </section>
+
+        <section class="overview">
+            <h2>Image Preparation</h2>
+
+            <article class="card imagery-description">
+                <p>
+                    While developing my five-page website, I learned
+                    how to prepare images for use on the web. This
+                    included resizing images before uploading them
+                    and selecting images that complemented the
+                    content of each page.
+                </p>
+
+                <p>
+                    The images below come from my original five-page
+                    website, which focused on my personal interests
+                    in baseball and golf.
+                </p>
+            </article>
+        </section>
+
+        <section class="overview" id="slideshow">
+            <h2>Interactive Image Slideshow</h2>
+
+            <div class="slideshow-intro">
+                <span class="new-feature">New Feature</span>
+
+                <p>
+                    For my final portfolio, I explored JavaScript
+                    by creating an interactive slideshow. Users can
+                    move between images using the navigation buttons
+                    below.
+                </p>
+            </div>
+
+            <div class="slideshow">
+
+                <figure class="slide">
+                    <img src="../five-page-website/Fenway-Park-field.jpg"
+                         alt="Fenway Park baseball field">
+                    <figcaption>Fenway Park</figcaption>
+                </figure>
+
+                <figure class="slide" hidden>
+                    <img src="../five-page-website/baseball.jpg"
+                         alt="Baseball imagery">
+                    <figcaption>Baseball</figcaption>
+                </figure>
+
+                <figure class="slide" hidden>
+                    <img src="../five-page-website/MyGolf.jpeg"
+                         alt="Personal golf photograph">
+                    <figcaption>My Golf Experience</figcaption>
+                </figure>
+
+                <figure class="slide" hidden>
+                    <img src="../five-page-website/golf.jpg"
+                         alt="Golf imagery">
+                    <figcaption>Golf</figcaption>
+                </figure>
+
+                <div class="slideshow-controls">
+                    <button class="button" id="previous" type="button">
+                        &#10094; Previous
+                    </button>
+
+                    <span id="image-counter" aria-live="polite">
+                        1 / 4
+                    </span>
+
+                    <button class="button" id="next" type="button">
+                        Next &#10095;
+                    </button>
+                </div>
+
+            </div>
+
+            <a class="button back-button" href="projects.html">
+                Back to Projects
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Riley Smith | MART 145 Web Design</p>
+    </footer>
+
+</body>
+</html>
