@@ -201,3 +201,42 @@ footer {
         padding: 35px 20px;
     }
 }
+
+/* Projects Page */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-grid .card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+}
+
+.project-grid .card p {
+    flex-grow: 1;
+}
+
+.project-grid .button {
+    margin-top: 15px;
+}
+
+.new-feature {
+    background-color: #dbeafe;
+    color: #1e40af;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+}
